@@ -18,7 +18,7 @@ const LOG_FILE = path.join(__dirname, 'delete_log.txt');
 
 // Função para logar em arquivo
 const logToFile = (message) => {
-    const timestamp = new Date().toISOString();
+    const timestamp = new Date().toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo' });
     fs.appendFileSync(LOG_FILE, `[${timestamp}] ${message}\n`);
 };
 

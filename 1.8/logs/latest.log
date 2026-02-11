@@ -1,82 +1,11 @@
-[18:43:46] [Server thread/INFO]: Starting minecraft server version 1.8
-[18:43:46] [Server thread/INFO]: Loading properties
-[18:43:46] [Server thread/WARN]: server.properties does not exist
-[18:43:46] [Server thread/INFO]: Generating new properties file
-[18:43:46] [Server thread/INFO]: Default game type: SURVIVAL
-[18:43:46] [Server thread/INFO]: Generating keypair
-[18:43:48] [Server thread/INFO]: Starting Minecraft server on *:25565
-[18:43:49] [Server thread/WARN]: Failed to load user banlist: 
-java.io.FileNotFoundException: banned-players.json (No such file or directory)
-	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_362]
-	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_362]
-	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_362]
-	at com.google.common.io.Files.newReader(Files.java:86) ~[server.jar:?]
-	at ss.g(SourceFile:124) ~[server.jar:?]
-	at pn.z(SourceFile:99) [server.jar:?]
-	at pn.<init>(SourceFile:25) [server.jar:?]
-	at po.i(SourceFile:171) [server.jar:?]
-	at net.minecraft.server.MinecraftServer.run(SourceFile:417) [server.jar:?]
-	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_362]
-[18:43:49] [Server thread/WARN]: Failed to load ip banlist: 
-java.io.FileNotFoundException: banned-ips.json (No such file or directory)
-	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_362]
-	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_362]
-	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_362]
-	at com.google.common.io.Files.newReader(Files.java:86) ~[server.jar:?]
-	at ss.g(SourceFile:124) ~[server.jar:?]
-	at pn.y(SourceFile:91) [server.jar:?]
-	at pn.<init>(SourceFile:27) [server.jar:?]
-	at po.i(SourceFile:171) [server.jar:?]
-	at net.minecraft.server.MinecraftServer.run(SourceFile:417) [server.jar:?]
-	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_362]
-[18:43:49] [Server thread/WARN]: Failed to load operators list: 
-java.io.FileNotFoundException: ops.json (No such file or directory)
-	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_362]
-	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_362]
-	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_362]
-	at com.google.common.io.Files.newReader(Files.java:86) ~[server.jar:?]
-	at ss.g(SourceFile:124) ~[server.jar:?]
-	at pn.A(SourceFile:107) [server.jar:?]
-	at pn.<init>(SourceFile:29) [server.jar:?]
-	at po.i(SourceFile:171) [server.jar:?]
-	at net.minecraft.server.MinecraftServer.run(SourceFile:417) [server.jar:?]
-	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_362]
-[18:43:49] [Server thread/WARN]: Failed to load white-list: 
-java.io.FileNotFoundException: whitelist.json (No such file or directory)
-	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_362]
-	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_362]
-	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_362]
-	at com.google.common.io.Files.newReader(Files.java:86) ~[server.jar:?]
-	at ss.g(SourceFile:124) ~[server.jar:?]
-	at pn.C(SourceFile:123) [server.jar:?]
-	at pn.<init>(SourceFile:30) [server.jar:?]
-	at po.i(SourceFile:171) [server.jar:?]
-	at net.minecraft.server.MinecraftServer.run(SourceFile:417) [server.jar:?]
-	at java.lang.Thread.run(Thread.java:750) [?:1.8.0_362]
-[18:43:49] [Server thread/INFO]: Preparing level "world"
-[18:43:50] [Server thread/INFO]: Preparing start region for level 0
-[18:43:52] [Server thread/INFO]: Preparing spawn area: 0%
-[18:43:53] [Server thread/INFO]: Preparing spawn area: 4%
-[18:43:54] [Server thread/INFO]: Preparing spawn area: 6%
-[18:43:55] [Server thread/INFO]: Preparing spawn area: 10%
-[18:43:56] [Server thread/INFO]: Preparing spawn area: 13%
-[18:43:57] [Server thread/INFO]: Preparing spawn area: 17%
-[18:43:58] [Server thread/INFO]: Preparing spawn area: 22%
-[18:43:59] [Server thread/INFO]: Preparing spawn area: 27%
-[18:44:00] [Server thread/INFO]: Preparing spawn area: 29%
-[18:44:02] [Server thread/INFO]: Preparing spawn area: 32%
-[18:44:03] [Server thread/INFO]: Preparing spawn area: 36%
-[18:44:04] [Server thread/INFO]: Preparing spawn area: 42%
-[18:44:05] [Server thread/INFO]: Preparing spawn area: 46%
-[18:44:06] [Server thread/INFO]: Preparing spawn area: 51%
-[18:44:07] [Server thread/INFO]: Preparing spawn area: 57%
-[18:44:08] [Server thread/INFO]: Preparing spawn area: 66%
-[18:44:09] [Server thread/INFO]: Preparing spawn area: 72%
-[18:44:10] [Server thread/INFO]: Preparing spawn area: 75%
-[18:44:11] [Server thread/INFO]: Preparing spawn area: 78%
-[18:44:12] [Server thread/INFO]: Preparing spawn area: 80%
-[18:44:13] [Server thread/INFO]: Preparing spawn area: 85%
-[18:44:14] [Server thread/INFO]: Preparing spawn area: 89%
-[18:44:15] [Server thread/INFO]: Preparing spawn area: 94%
-[18:44:16] [Server thread/INFO]: Done (26.822s)! For help, type "help" or "?"
-[18:45:08] [Server Shutdown Thread/INFO]: Stopping server
+[16:02:35] [Server thread/INFO]: Starting minecraft server version 1.8
+[16:02:35] [Server thread/INFO]: Loading properties
+[16:02:35] [Server thread/INFO]: Default game type: SURVIVAL
+[16:02:35] [Server thread/INFO]: Generating keypair
+[16:02:35] [Server thread/INFO]: Starting Minecraft server on *:25565
+[16:02:36] [Server thread/INFO]: Preparing level "world"
+[16:02:36] [Server thread/INFO]: Preparing start region for level 0
+[16:02:37] [Server thread/INFO]: Preparing spawn area: 17%
+[16:02:38] [Server thread/INFO]: Preparing spawn area: 89%
+[16:02:38] [Server thread/INFO]: Done (2.283s)! For help, type "help" or "?"
+[16:03:19] [Server Shutdown Thread/INFO]: Stopping server
