@@ -1,0 +1,61 @@
+[2026-02-11T15:43:14.856Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T15:43:15.948Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T15:44:06.468Z] [DELETE] Recebida requisição para deletar o servidor: painelnovoTESTENEO
+[2026-02-11T15:44:06.469Z] [DELETE] Caminho completo do servidor a ser deletado: /home/user/painel-minecraft_V4/painel-minecraft/painelnovoTESTENEO
+[2026-02-11T15:44:06.469Z] [DELETE] Verificando se a pasta '/home/user/painel-minecraft_V4/painel-minecraft/painelnovoTESTENEO' existe.
+[2026-02-11T15:44:06.469Z] [DELETE] A pasta 'painelnovoTESTENEO' existe. Tentando deletar com rimraf...
+[2026-02-11T15:44:06.647Z] [DELETE] Operação rimraf concluída para 'painelnovoTESTENEO'. Verificando se a pasta ainda existe.
+[2026-02-11T15:44:06.649Z] [DELETE] SUCESSO: Servidor 'painelnovoTESTENEO' deletado.
+[2026-02-11T15:44:59.059Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T15:45:00.694Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T15:45:55.004Z] [DELETE] Recebida requisição para deletar o servidor: vanila testando
+[2026-02-11T15:45:55.006Z] [DELETE] Caminho completo do servidor a ser deletado: /home/user/painel-minecraft_V4/painel-minecraft/vanila testando
+[2026-02-11T15:45:55.007Z] [DELETE] Verificando se a pasta '/home/user/painel-minecraft_V4/painel-minecraft/vanila testando' existe.
+[2026-02-11T15:45:55.007Z] [DELETE] A pasta 'vanila testando' existe. Tentando deletar com rimraf...
+[2026-02-11T15:45:55.155Z] [DELETE] Operação rimraf concluída para 'vanila testando'. Verificando se a pasta ainda existe.
+[2026-02-11T15:45:55.156Z] [DELETE] SUCESSO: Servidor 'vanila testando' deletado.
+[2026-02-11T15:45:55.943Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T15:45:57.078Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T15:47:30.753Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T15:47:32.736Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T15:47:50.513Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T15:47:51.548Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T15:47:53.682Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T15:58:01.276Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T15:58:10.229Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T16:07:47.041Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T16:07:50.606Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T16:08:22.457Z] [DELETE] Recebida requisição para deletar o servidor: u
+[2026-02-11T16:08:22.457Z] [DELETE] Caminho completo do servidor a ser deletado: /home/user/painel-minecraft_V4/painel-minecraft/u
+[2026-02-11T16:08:22.457Z] [DELETE] Verificando se a pasta '/home/user/painel-minecraft_V4/painel-minecraft/u' existe.
+[2026-02-11T16:08:22.458Z] [DELETE] A pasta 'u' existe. Tentando deletar com rimraf...
+[2026-02-11T16:08:22.730Z] [DELETE] Operação rimraf concluída para 'u'. Verificando se a pasta ainda existe.
+[2026-02-11T16:08:22.730Z] [DELETE] SUCESSO: Servidor 'u' deletado.
+[2026-02-11T16:18:01.843Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T16:18:04.492Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T16:22:00.042Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T16:22:01.018Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T16:22:26.524Z] [DELETE] Recebida requisição para deletar o servidor: forgetestando
+[2026-02-11T16:22:26.524Z] [DELETE] Caminho completo do servidor a ser deletado: /home/user/painel-minecraft_V4/painel-minecraft/forgetestando
+[2026-02-11T16:22:26.524Z] [DELETE] Verificando se a pasta '/home/user/painel-minecraft_V4/painel-minecraft/forgetestando' existe.
+[2026-02-11T16:22:26.525Z] [DELETE] A pasta 'forgetestando' existe. Tentando deletar com rimraf...
+[2026-02-11T16:22:26.713Z] [DELETE] Operação rimraf concluída para 'forgetestando'. Verificando se a pasta ainda existe.
+[2026-02-11T16:22:26.713Z] [DELETE] SUCESSO: Servidor 'forgetestando' deletado.
+[2026-02-11T16:28:55.652Z] [DELETE] Recebida requisição para deletar o servidor: forge
+[2026-02-11T16:28:55.660Z] [DELETE] Caminho completo do servidor a ser deletado: /home/user/painel-minecraft_V4/painel-minecraft/forge
+[2026-02-11T16:28:55.660Z] [DELETE] Verificando se a pasta '/home/user/painel-minecraft_V4/painel-minecraft/forge' existe.
+[2026-02-11T16:28:55.661Z] [DELETE] A pasta 'forge' existe. Tentando deletar com rimraf...
+[2026-02-11T16:28:55.896Z] [DELETE] Operação rimraf concluída para 'forge'. Verificando se a pasta ainda existe.
+[2026-02-11T16:28:55.896Z] [DELETE] SUCESSO: Servidor 'forge' deletado.
+[2026-02-11T16:31:20.913Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T16:31:22.720Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T16:33:24.837Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T16:33:25.797Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T16:39:49.687Z] --- INICIANDO O SERVIDOR ---
+[2026-02-11T16:39:51.391Z] [SERVIDOR] Servidor unificado pronto em http://localhost:3000
+[2026-02-11T17:02:52.421Z] [DELETE] Recebida requisição para deletar o servidor: neoforgeteste
+[2026-02-11T17:02:52.423Z] [DELETE] Caminho completo do servidor a ser deletado: /home/user/painel-minecraft_V4/painel-minecraft/neoforgeteste
+[2026-02-11T17:02:52.425Z] [DELETE] Verificando se a pasta '/home/user/painel-minecraft_V4/painel-minecraft/neoforgeteste' existe.
+[2026-02-11T17:02:52.426Z] [DELETE] A pasta 'neoforgeteste' existe. Tentando deletar com rimraf...
+[2026-02-11T17:02:52.683Z] [DELETE] Operação rimraf concluída para 'neoforgeteste'. Verificando se a pasta ainda existe.
+[2026-02-11T17:02:52.683Z] [DELETE] SUCESSO: Servidor 'neoforgeteste' deletado.
