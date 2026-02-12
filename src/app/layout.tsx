@@ -8,6 +8,7 @@ const oxanium = Oxanium({ subsets: ["latin"], weight: ["400", "600", "700"], var
 export const metadata: Metadata = {
   title: "Painel Gamer — Minecraft Host (Preto & Vermelho)",
   description: "Painel moderno estilo gamer (preto e vermelho) para gerenciamento de servidor Minecraft: console com chat de comandos e gerenciador de arquivos (mock frontend).",
+  viewport: "width=device-width, initial-scale=1.0",
 };
 
 export default function RootLayout({
