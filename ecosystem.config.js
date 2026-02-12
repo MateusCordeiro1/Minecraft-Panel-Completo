@@ -1,9 +1,9 @@
 module.exports = {
   apps : [{
-    name   : "painel-gamer",
-    script : "server.js",
+    name   : "minecraft-panel",
+    script : "./server.js",
     env: {
-      "TZ": "America/Sao_Paulo"
+      TZ: "America/Sao_Paulo"
     }
   }]
 }

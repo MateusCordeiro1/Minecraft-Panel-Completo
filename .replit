@@ -1,0 +1,8 @@
+language = "nodejs"
+run = "npm start"
+
+[deployment]
+run = ["npm", "start"]
+
+[packager.features]
+packageSearch = true
